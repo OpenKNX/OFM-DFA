@@ -1,10 +1,12 @@
-# (upcoming)
+# 2016-12-09 v0.8.3 ("Bedingter Startzustand: Service-Release")
 
-* Fix #72: Show Startup and do not include "NO_TIMEOUT" in Channel-State Response
-* Cleanup/Fix: Misspelling call of `openknx.console` method `writeDiagenoseKo` -> `writeDiagnoseKo`
-* Fix: ParameterType-Names were not in sync with id for Part DfaChoiceStateENUM
-* Minor Cleanup: Compile-Time-Checks
-* Doc: Minor Fixes
+* Fix #72: Anzeige von Startvorgang und Entfernen von `NO_TIMEOUT` in Kanal-Diagnose-Antwort
+* Fix: ParameterType-Namen wichen von Ids ab
+    * Merged Part: DfaChoiceStateENUM (wurde nicht Teil des ausgegebenen XML)
+* Bereinigung/Fix/Dokumentation:
+  * Compile-Time-Checks
+  * Falsch geschriebener Methoden-Name für  `openknx.console` (Methode `writeDiagenoseKo` -> `writeDiagnoseKo`)
+  * Dokumentation: Kleinere Korrekturen
 
 
 # 2026-04-04 v0.8.2 ("Bedingter Startzustand + Input Fixes")
